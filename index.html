@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Error</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: muncul 0.4s ease;
+}
+
+@keyframes muncul {
+    from {transform: scale(0.7); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+
+h2 {
+    color: red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>⚠️ ERROR</h2>
+    <p><b>UPS... SOAL BELUM ADA !</b><br>SILAHKAN HUBUNGI GURUMU.</p>
+</div>
+
+</body>
+</html>
